@@ -1,0 +1,13 @@
+{
+  "name": "medan-explore-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx vercel dev",
+    "build": "node --check api/health.js && node --check lib/cors.js && node --check lib/supabase.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4"
+  }
+}
