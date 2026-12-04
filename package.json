@@ -5,9 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "npx vercel dev",
-    "build": "node --check api/health.js && node --check lib/cors.js && node --check lib/supabase.js"
+    "build": "node --check api/health.js && node --check api/[...path].js && node --check server/app.cjs"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.57.4"
+    "@supabase/supabase-js": "^2.57.4",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.7",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1"
   }
 }
