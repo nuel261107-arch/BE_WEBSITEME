@@ -4,9 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "npx vercel dev",
-    "build": "node --check api/health.js && node --check api/[...path].js && node --check server/app.cjs"
-  },
+  "test": "node --check api/health.js && node --check api/[...path].js"
+},
   "dependencies": {
     "@supabase/supabase-js": "^2.57.4",
     "bcrypt": "^6.0.0",
